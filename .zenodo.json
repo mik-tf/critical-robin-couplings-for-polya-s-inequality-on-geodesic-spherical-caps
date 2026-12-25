@@ -1,0 +1,38 @@
+{
+  "title": "Critical Robin Couplings for Pólya's Inequality on Geodesic Spherical Caps",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/critical-robin-couplings-for-polya-s-inequality-on-geodesic-spherical-caps",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25571365",
+      "relation": "continues",
+      "scheme": "doi"
+    }
+  ],
+  "description": "<p>On the geodesic cap B_T on the unit d-sphere (d &gt;= 2, T in (0, pi)), we study the Laplacian with Robin boundary condition du/dn + alpha u = 0, where alpha may have either sign. We determine the sharp high-frequency growth of the crossing coupling alpha_k(T) at which the k-th eigenvalue meets its Weyl value M_k^2 = (k/V)^(2/d), and characterize the global threshold alpha*(d, T) = inf_{k &gt;= 1} alpha_k(T). Below the hemisphere (T &lt; pi/2), alpha_k(T)/M_k converges to an explicit positive constant a_d (with a_2 = 3/4). Beyond the hemisphere (T &gt; pi/2), modes trapped in the equatorial band prevent convergence and inject a coherent sawtooth term into the two-term counting law, yielding a sharp dichotomy at T_asymp(d) = pi - arcsin((2/3)^(1/(d-1))): alpha*(d, T) is finite for T &lt; T_asymp(d) and equals -infinity for T &gt; T_asymp(d). At the hemisphere (T = pi/2), we prove alpha*(2, pi/2) = 0, alpha*(d, pi/2) &gt; 0 for all d &gt;= 3, and the exact closed-form threshold alpha*(3, pi/2) = 0.186163058418... attained at k = 1, backed by a zero-libm C99 interval-arithmetic certificate and an independent 30-digit mpmath cross-check.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Robin eigenvalues",
+    "Pólya's conjecture",
+    "spherical cap",
+    "Weyl's law",
+    "trapped modes",
+    "hemisphere",
+    "Laplace-Beltrami operator",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

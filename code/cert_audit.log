@@ -1,0 +1,7 @@
+C99 interval certificate audit (cert_robin.c)
+[O2] FMA=0 hwsqrt=0 x87=0 libm=0
+[O0] FMA=0 hwsqrt=0 x87=0 libm=0
+SHA256(-O2) = 41b5cd5046220152d4d1f8ac2422da2983e49263f57e8850bcfbfed5b4fd7e0c
+SHA256(-O0) = 41b5cd5046220152d4d1f8ac2422da2983e49263f57e8850bcfbfed5b4fd7e0c
+Comparison: -O0 == -O2 (byte-identical)
+Instruction audit: FMA=0 hwsqrt=0 x87=0 libm=0

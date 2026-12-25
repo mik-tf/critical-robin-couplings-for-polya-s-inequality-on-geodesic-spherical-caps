@@ -1,0 +1,76 @@
+Robin Polya thresholds on spherical caps: interval certificate
+
+[A] hemisphere of S^3: alpha*(3,pi/2)=alpha_1
+nu_1                               [2.074108784247971, 2.074108784247986] width 1.4e-14
+alpha*(3,pi/2)                     [0.186163058418265, 0.186163058418319] width 5.2e-14
+alpha*(3,pi/2) in (0.186163058417, 0.186163058420)         PASS
+alpha_1 from the cap formula       [0.186163058418193, 0.186163058418391] width 2.0e-13
+cap formula meets closed form                              PASS
+A = 4 alpha*/pi                    [0.237030167746978, 0.237030167747046] width 6.7e-14
+sectors 3<=n<=400: least margin 0.069478002926 at n=4, l=1
+room exceeds shift in every sector, 3<=n<=400              PASS
+rho_2                              [0.301927248894613, 0.301927248894640] width 2.6e-14
+shift bound, l+1/2<=n/2, n>=3      [0.275779725288157, 0.275779725288238] width 7.9e-14
+shift bound < rho_2                                        PASS
+alpha* < pi/12                                             PASS
+
+[B] first-eigenvalue bound alpha_1(T) on S^2 (with Lemma 5)
+alpha_1(2, 60 deg)                 [0.153636236400684, 0.153636236401296] width 6.1e-13
+sign & Lemma 5 for alpha_1(2, 60 deg)                      PASS
+alpha_1(2, 75 deg)                 [0.078829026588929, 0.078829026589318] width 3.9e-13
+sign & Lemma 5 for alpha_1(2, 75 deg)                      PASS
+alpha_1(2, 89 deg)                 [0.005765569664641, 0.005765569664675] width 3.3e-14
+sign & Lemma 5 for alpha_1(2, 89 deg)                      PASS
+alpha_1(2, 91 deg)                 [-0.005872293571262, -0.005872293571222] width 3.8e-14
+sign & Lemma 5 for alpha_1(2, 91 deg)                      PASS
+alpha_1(2, 100 deg)                [-0.064792272316346, -0.064792272316136] width 2.1e-13
+sign & Lemma 5 for alpha_1(2, 100 deg)                     PASS
+alpha_1(2, 120 deg)                [-0.266984451641846, -0.266984451640961] width 8.8e-13
+sign & Lemma 5 for alpha_1(2, 120 deg)                     PASS
+alpha_1(2, 135 deg)                [-0.565897135877372, -0.565897135875827] width 1.5e-12
+sign & Lemma 5 for alpha_1(2, 135 deg)                     PASS
+
+[C] first-eigenvalue bound alpha_1(T) on S^3 (with Lemma 5)
+alpha_1(3, 60 deg)                 [0.404784714998498, 0.404784714998873] width 3.7e-13
+sign & Lemma 5 for alpha_1(3, 60 deg)                      PASS
+alpha_1(3, 75 deg)                 [0.296277173178068, 0.296277173178302] width 2.3e-13
+sign & Lemma 5 for alpha_1(3, 75 deg)                      PASS
+alpha_1(3, 90 deg)                 [0.186163058418188, 0.186163058418397] width 2.1e-13
+sign & Lemma 5 for alpha_1(3, 90 deg)                      PASS
+alpha_1(3, 100 deg)                [0.091078271676436, 0.091078271676751] width 3.1e-13
+sign & Lemma 5 for alpha_1(3, 100 deg)                     PASS
+alpha_1(3, 107 deg)                [0.002441271889659, 0.002441271890103] width 4.4e-13
+sign & Lemma 5 for alpha_1(3, 107 deg)                     PASS
+alpha_1(3, 108 deg)                [-0.012360751608117, -0.012360751607669] width 4.5e-13
+sign & Lemma 5 for alpha_1(3, 108 deg)                     PASS
+alpha_1(3, 120 deg)                [-0.253601912539461, -0.253601912538792] width 6.7e-13
+sign & Lemma 5 for alpha_1(3, 120 deg)                     PASS
+alpha_1(3, 135 deg)                [-0.862773706170564, -0.862773706169490] width 1.1e-12
+sign & Lemma 5 for alpha_1(3, 135 deg)                     PASS
+
+[D] semiclassical critical slopes
+kappa_2(3/4)                       [-0.000000000000003, 0.000000000000003] width 5.1e-15
+kappa_2(3/4) encloses 0                                    PASS
+a_3 (zero of kappa_3)              [0.621184459919106, 0.621184459919164] width 5.7e-14
+kappa_3 changes sign strictly across the bracket           PASS
+a_3 in (0.6211, 0.6212)                                    PASS
+b* (zero of kappa_inf)             [1.087643042759736, 1.087643042803393] width 4.4e-11
+kappa_inf changes sign strictly across the bracket         PASS
+
+[E] threshold angles T_asymp(d,a), degrees
+T_asymp(2, -1.00)                  [159.931353487513291, 159.931353487514344] width 1.1e-12
+T_asymp(2, -0.75)                  [156.421821521797482, 156.421821521798876] width 1.4e-12
+T_asymp(2, -0.50)                  [151.826964443764211, 151.826964443765690] width 1.5e-12
+T_asymp(2, -0.25)                  [145.836746741845274, 145.836746741846867] width 1.6e-12
+T_asymp(2, 0.00)                   [138.189685104220529, 138.189685104222264] width 1.7e-12
+T_asymp(2, 0.25)                   [128.668282492533592, 128.668282492535355] width 1.8e-12
+T_asymp(2, 0.50)                   [116.565051177077080, 116.565051177078900] width 1.8e-12
+T_asymp(3, -1.00)                  [150.549335104140368, 150.549335104141904] width 1.5e-12
+T_asymp(3, -0.75)                  [145.891195952700627, 145.891195952702192] width 1.6e-12
+T_asymp(3, -0.50)                  [140.167680150184167, 140.167680150185817] width 1.6e-12
+T_asymp(3, -0.25)                  [133.289251175331997, 133.289251175334187] width 2.2e-12
+T_asymp(3, 0.00)                   [125.264389682753986, 125.264389682755337] width 1.4e-12
+T_asymp(3, 0.25)                   [115.988433743404399, 115.988433743405936] width 1.5e-12
+T_asymp(3, 0.50)                   [104.061138839442392, 104.061138839444752] width 2.4e-12
+
+checks 24, failures 0: CERTIFIED

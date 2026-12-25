@@ -1,0 +1,39 @@
+== sabotage 1 ==
+alpha*(3,pi/2) in (0.186163058417, 0.186163058420)         FAIL
+cap formula meets closed form                              FAIL
+checks 24, failures 2: REJECTED
+exit code 1
+== sabotage 2 ==
+room exceeds shift in every sector, 3<=n<=400              FAIL
+checks 24, failures 1: REJECTED
+exit code 1
+== sabotage 3 ==
+sign & Lemma 5 for alpha_1(2, 91 deg)                      FAIL
+checks 24, failures 1: REJECTED
+exit code 1
+== sabotage 4 ==
+kappa_2(3/4) encloses 0                                    FAIL
+checks 24, failures 1: REJECTED
+exit code 1
+== sabotage 5 ==
+kappa_3 changes sign strictly across the bracket           FAIL
+checks 24, failures 1: REJECTED
+exit code 1
+== sabotage 6 ==
+kappa_inf changes sign strictly across the bracket         FAIL
+checks 24, failures 1: REJECTED
+exit code 1
+== sabotage 7 ==
+cap formula meets closed form                              FAIL
+sign & Lemma 5 for alpha_1(2, 91 deg)                      FAIL
+sign & Lemma 5 for alpha_1(2, 100 deg)                     FAIL
+sign & Lemma 5 for alpha_1(2, 120 deg)                     FAIL
+sign & Lemma 5 for alpha_1(2, 135 deg)                     FAIL
+sign & Lemma 5 for alpha_1(3, 90 deg)                      FAIL
+sign & Lemma 5 for alpha_1(3, 100 deg)                     FAIL
+sign & Lemma 5 for alpha_1(3, 107 deg)                     FAIL
+sign & Lemma 5 for alpha_1(3, 108 deg)                     FAIL
+sign & Lemma 5 for alpha_1(3, 120 deg)                     FAIL
+sign & Lemma 5 for alpha_1(3, 135 deg)                     FAIL
+checks 24, failures 11: REJECTED
+exit code 1

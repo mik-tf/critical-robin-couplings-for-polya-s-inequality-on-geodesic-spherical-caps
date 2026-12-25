@@ -1,0 +1,16 @@
+d=2 T=60 a=0.75  predicted liminf 0.0000 limsup 0.0000
+   nu in (100,101): min -0.0606 max 0.0583
+   nu in (200,201): min -0.0553 max 0.0471
+   nu in (400,401): min -0.0236 max 0.0228
+d=2 T=150 a=0  predicted liminf -0.2500 limsup 0.7500
+   nu in (100,101): min -0.1943 max 0.7030
+   nu in (200,201): min -0.2011 max 0.7286
+   nu in (400,401): min -0.1889 max 0.7320
+d=2 T=150 a=-0.4167  predicted liminf 0.0000 limsup 1.0000
+   nu in (100,101): min 0.0844 max 0.9417
+   nu in (200,201): min 0.0283 max 0.8882
+   nu in (400,401): min 0.0308 max 0.9418
+d=3 T=140 a=0.3  predicted liminf -0.2528 limsup 0.3341
+   nu in (100,101): min -0.2524 max 0.3004
+   nu in (200,201): min -0.2467 max 0.3058
+   nu in (400,401): min -0.2449 max 0.3097

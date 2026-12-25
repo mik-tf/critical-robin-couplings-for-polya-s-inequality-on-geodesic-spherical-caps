@@ -1,0 +1,36 @@
+Residual-Risk Audit Receipt (2026-12-25)
+Paper: Critical Robin Couplings for Polya's Inequality on Geodesic Spherical Caps
+Paper ID: robin-spherical-cap-polya
+
+Upgrade 1 - Outward-rounded printing and 50-digit numerical audit
+- Audited every printf/fprintf in code/cert_robin.c against exact IEEE-754 binary64 hex readback (%a).
+- Finding: out() used printf("%.15f, %.15f") and the sector margin line used printf("%.12f") under round-to-nearest, producing 35/77 inward-rounded decimal endpoints in code/cert_robin.txt, including two 15-decimal enclosures copied into paper.md:
+  - alpha*(3, pi/2) in Table 2 Section A: [0.186163058418266, 0.186163058418318] (exact binary64 lo = 0.186163058418265942..., hi = 0.186163058418318095...);
+  - a_3 in Proposition 2: [0.621184459919107, 0.621184459919164] (exact binary64 lo = 0.621184459919106757...).
+- Fix applied: replaced printf("%.15f") and printf("%.12f") in code/cert_robin.c with fmt_out(), which splits the integer floor from the fractional part and applies outward-widened integer scaling (dn/up, zero libm, zero glibc float rounding). Updated the two 15-decimal intervals in paper.md to [0.186163058418265, 0.186163058418319] and [0.621184459919106, 0.621184459919164], regenerated code/cert_robin.txt and code/SHA256SUMS, and rebuilt the PDF (23 pages, 0 errors, 0 overfull lines).
+- Post-fix verification: 0/77 inward-rounded decimal endpoints across all 38 intervals and the sector margin; -O0 == -O2 byte-identical; 0 FMA, 0 hwsqrt, 0 x87, 0 libm; verify_mpmath.py 0 mismatches.
+- 50-digit mpmath audit of paper.md: all Table 1 entries (alpha_1 for d = 2, 3 and T_asymp(d, a) for d = 2, 3), Proposition 2 enclosures for a_3 and b*, Theorem 4 formula alpha*(3, pi/2) = 0.1861630584182924..., and all Theorem 4 intermediate proof bounds (< 0.186164, < 0.23704, > 0.3019, < 0.2759, <= 0.2422, <= 0.0025, >= 0.2857) verified with 0 discrepancies.
+
+Upgrade 2 - Paired sabotage controls
+- Verified all 7 sabotage modes (sab = 1..7) in code/cert_robin.c against the unsabotaged control (sab = 0: 24/24 checks PASS, exit 0) at exact identical parameters:
+  - sab 1 (alpha*(3, pi/2) shift): fails 2/24 checks (alpha* range + cap formula match), exit 1.
+  - sab 2 (drop 3*l*(l-1) sector offset): fails 1/24 checks (room exceeds shift 3 <= n <= 400), exit 1.
+  - sab 3 (shift S^2 angles by -3 deg): fails 1/24 checks (sign & Lemma 5 for alpha_1(2, 91 deg)), exit 1.
+  - sab 4 (corrupt kappa_2 constant): fails 1/24 checks (kappa_2(3/4) encloses 0), exit 1.
+  - sab 5 (collapse a_3 bracket): fails 1/24 checks (kappa_3 sign change), exit 1.
+  - sab 6 (collapse b* bracket): fails 1/24 checks (kappa_inf sign change), exit 1.
+  - sab 7 (invert Lemma 5(b) check a_0 < a_1): fails 11/24 checks (all 11 case (b) entries), exit 1.
+- All 7 sabotage modes are paired with a verified passing control and reject surgically at their named gates.
+
+Upgrade 3 - Adversarial boundary-hypothesis scan (1,346 points, 30-50 digit mpmath)
+- Theorems 1-4, Corollary 1, Propositions 1-2, and Lemmas 1-5 scanned at 1,346 boundary points:
+  - Lemma 2: kappa_d(a) strict decrease, limits, closed forms and reflection for d in {2, 3, 4, 5, 8, 12}, a in [-100, 100];
+  - Theorem 1 and Corollary 1: T -> 0+, pi/2-, pi/2+, T_asymp(d)-, T_asymp(d)+, pi- across d = 2..11 and T_asymp(d, a) monotonicity;
+  - Lemma 4: Watson bound G(nu, L) > sqrt(nu^2 - L^2) and decrease G(nu, L+2) < G(nu, L) for delta in {1e-8, 0.5, 1 - 1e-8};
+  - Theorem 3: hemisphere room rho_{d,m} = 0 for d = 2 and > 0 for d = 3..11 up to m = 1000;
+  - Theorem 4: inequality (7.4) across n = 3..70 and n in {100, 401, 500, 1000};
+  - Proposition 1: high-d convergence kappa_d(b/sqrt(d)) -> kappa_inf(b);
+  - Lemma 5: Z_1 = 0 and case (a)/(b) verified on S^3 across T in [1 deg, 135 deg] (and confirmed hypothesis (b) cleanly separates above 135 deg where l = 0 crosses below l = 1).
+- Result: 1,346/1,346 points passed, 0 failures.
+
+Status: ALL 3 RESIDUAL-RISK UPGRADES PASS.

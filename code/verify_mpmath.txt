@@ -1,0 +1,19 @@
+alpha*(3,pi/2) closed form vs hypergeometric             0.1861630584182924     0.1861630584182924 ok
+alpha_1(2,60 deg) vs certificate                         0.1536362364009906         0.153636236401 ok
+alpha_1(3,60 deg) vs certificate                         0.4047847149986863         0.404784714999 ok
+alpha_1(2,120 deg) vs certificate                       -0.2669844516414009        -0.266984451641 ok
+alpha_1(3,120 deg) vs certificate                       -0.2536019125391252        -0.253601912539 ok
+kappa_2(-1.5) quadrature vs closed                        2.802775637731995      2.802775637731995 ok
+kappa_2(-0.7) quadrature vs closed                         1.42065556157337       1.42065556157337 ok
+kappa_2(0.3) quadrature vs closed                         0.244030650891055      0.244030650891055 ok
+kappa_2(2.0) quadrature vs closed                       -0.2639320225002103    -0.2639320225002103 ok
+kappa_3(0.3) quadrature vs closed                        0.1967676659002473     0.1967676659002473 ok
+kappa_3(-0.3) quadrature vs reflection                   0.9832323340997527     0.9832323340997527 ok
+kappa_3(2.0) quadrature vs closed                       -0.2974033682308299    -0.2974033682308299 ok
+kappa_3(-2.0) quadrature vs reflection                     9.29740336823083       9.29740336823083 ok
+a_3 = 0.621184459919125334319172243343 
+b*  = 1.08764304278170553730898718193
+d=400 b=1: kappa_d(b/sqrt d) = 0.023172809, limit 0.023156584
+d=400 b=-1: kappa_d(b/sqrt d) = 2.2681014, limit 2.274286
+T_asymp(2,0), T_asymp(3,0) = 138.189685104221 125.264389682755
+ALL OK
