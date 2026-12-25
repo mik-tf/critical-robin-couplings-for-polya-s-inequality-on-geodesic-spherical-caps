@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-25. (DOI to be added)
+Version 1.0.1, 2026-12-25. (DOI: [10.5281/zenodo.25641778](https://doi.org/10.5281/zenodo.25641778))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641778.svg)](https://doi.org/10.5281/zenodo.25641778)
 
 We determine the sharp high-frequency growth of the Robin crossing couplings `alpha_k(T)` on geodesic caps `B_T` of `S^d` (`d >= 2`), establish the finite-versus-infinite phase dichotomy at `T_asymp(d) = pi - arcsin((2/3)^(1/(d-1)))`, and prove the exact hemisphere thresholds including `alpha*(2, pi/2) = 0` and `alpha*(3, pi/2) = 0.186163058418...`.
 

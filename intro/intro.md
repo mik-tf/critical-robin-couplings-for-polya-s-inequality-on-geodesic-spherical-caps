@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Robin eigenvalues; Pólya's conjecture; spherical cap; Weyl's law; trapped modes; hemisphere.
 
-*Version 1.0, 2026-12-25. CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641778](https://doi.org/10.5281/zenodo.25641778). CC BY 4.0.*
 
 # From flat drums to curved caps {#sec.curved}
 

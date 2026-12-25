@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 58J50, 33C45.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641778](https://doi.org/10.5281/zenodo.25641778). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -546,7 +546,7 @@ The main limitations of the present theorems are clear. The critical boundary an
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/critical-robin-couplings-for-polya-s-inequality-on-geodesic-spherical-caps; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/critical-robin-couplings-for-polya-s-inequality-on-geodesic-spherical-caps (DOI: 10.5281/zenodo.25641778).
 
 All source code, certificate transcripts, verification scripts, and figure scripts accompany this paper in the `code/` directory (MIT-licensed):
 
